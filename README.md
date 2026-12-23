@@ -39,6 +39,5 @@ python main.py
 4. Used functions and conditionals statements
 5. Build a menu driven application
 ## Project preview
-![Expense Tracker Preview]
-(project-preview.png)
+<img src="project-preview.png" alt="Expense Tracker Preview" width="500">
 
